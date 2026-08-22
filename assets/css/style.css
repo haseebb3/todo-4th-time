@@ -7,3 +7,12 @@
 body{
   background-color: #ededed;
 }
+
+.formCard{
+  background-color: rgb(234, 250, 255);
+}
+
+.card{
+  box-shadow: 1px 1px 8px black;
+}
+
