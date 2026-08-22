@@ -10,72 +10,47 @@
     integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-  <title>todo 5th time</title>
+  <title>todo 4nd time</title>
   <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 
 <body>
-  <h3 class="bg-warning text-center">Todo-5th with complete status</h3>
-  <section>
-    <div class="container-fluid">
-      <div class="row">
-        <div class="col-md-4 offset-md-1 mt-4">
-          <div class="card formCard">
-            <div class="card-body">
-              <form id="todoForm">
-                <div class="form-group">
-                  <label for="todo">Enter Todo</label>
-                  <input type="tex" class="form-control" id="todo">
-                </div>
-                <div class="form-group">
-                  <label for="completeStatus">Complete status</label>
-                  <select id="completeStatus" class="form-control">
-                    <option value=true>Completed</option>
-                    <option value=false>Pending</option>
-                  </select>
-                </div>
+  <h3 class="bg-warning text-center">Todo 4th</h3>
 
-                <button id="addTodoBtn" type="submit" class="btn btn-sm btn-block btn-primary">Add Todo</button>
-                <button id="updateTodoBtn" type="button" class="btn btn-sm btn-block btn-primary d-none">Update
-                  Todo</button>
-              </form>
-            </div>
-          </div>
-        </div>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-5 offset-md-1 mt-5">
+        <div class="card">
+          <div class="card-body">
+            <form id="form" class="form-group">
+              <label for="todoInput">Enter todo : </label>
+              <input type="text" autocomplete="off" id="todoInput" class="form-control mb-3">
 
-        <div class="col-md-6 mt-4">
-          <div class="card">
-            <h3 class="text-center bg-primary">Todo List</h3>
-            <div class="card-body">
-              <ul class="list-group" id="todoList">
-                <!-- <li class="list-group-item d-flex justify-content-between align-items-center">
-                  <div>
-                    <div>
-                      <strong>HTML</strong>
-                      <span class="badge badge-primary">Completed</span>
-                    </div>
-                  </div>
-                  <div>
-                    <button class="btn btn-sm btn-primary mr-2"><i class="fa-solid fa-pen-to-square" role="button"></i></button>
-                    <button class="btn btn-sm btn-danger"><i class="fa-solid fa-trash" role="button"></i></button>
-                  </div>
-                </li> -->
-              </ul>
-
-            </div>
+              <button class="btn btn-primary btn-block" type="submit" id="addTodoBtn">Add todo</button>
+              <button class="btn btn-primary btn-block d-none" type="button" id="updateTodoBtn">Update todo</button>
+            </form>
           </div>
         </div>
       </div>
+
+      <div class="col-md-5 mt-5">
+        <ul id="list" class="list-group ">
+
+          <!-- <li class="list-group-item d-flex justify-content-between align-items-center">
+            <strong>kfkdf</strong>
+            <div>
+              <i class="fa-solid fa-pen-to-square fa-2x text-primary mr-3"></i>
+              <i class="fa-solid fa-trash-can fa-2x text-danger"></i>
+            </div>
+          </li> -->
+
+        </ul>
+      </div>
     </div>
-  </section>
+  </div>
 
-  
-
-  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
   <script src="./assets/js/app.js"></script>
 </body>
-
-
-
 
 </html>
